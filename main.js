@@ -174,7 +174,7 @@ Alamat  : ${alamat}
 
 Mohon info selanjutnya untuk proses pembayaran. Terima kasih! 😊`;
 
-  const waNumber = '628xxxxxxxxxx'; // Ganti dengan nomor WA bisnis
+  const waNumber = '628161318281'; // Ganti dengan nomor WA bisnis
   const waUrl = `https://wa.me/${waNumber}?text=${encodeURIComponent(msg)}`;
   window.open(waUrl, '_blank');
 }
