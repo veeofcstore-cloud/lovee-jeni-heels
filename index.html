@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="LOVEE JENI Heels – Kitten heels 5cm yang elegan, nyaman seharian, tersedia warna Hitam, Light Cream, dan Biscuit. Auto Jenjang, Auto Cantik!" />
+  <meta property="og:title" content="LOVEE JENI Heels – Auto Jenjang, Nyaman Seharian" />
+  <meta property="og:description" content="Kitten heels 5cm premium dengan desain minimalis. Cocok untuk kerja, kondangan, & hangout. Order sekarang, gratis ongkir!" />
+  <meta property="og:image" content="assets/hero-lifestyle.png" />
+  <meta property="og:type" content="product" />
+  <!-- Meta Pixel Base Code -->
+  <script>
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+    document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', 'YOUR_PIXEL_ID');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=YOUR_PIXEL_ID&ev=PageView&noscript=1"/></noscript>
+  <!-- End Meta Pixel -->
+  <title>LOVEE JENI Heels – Auto Jenjang, Nyaman Seharian</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <div class="logo">
+        <span class="logo-v">V</span><span class="logo-text">LOVEE</span>
+        <span class="logo-sub">OFFICIAL STORE</span>
+      </div>
+      <div class="nav-cta">
+        <a href="#order" class="btn-nav" onclick="fbq('track','Lead')">Pesan Sekarang</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="assets/hero-lifestyle.png" alt="LOVEE JENI Heels dipakai model" class="hero-img" id="heroImg" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Kitten Heels 5 CM · Premium</p>
+      <h1 class="hero-title">AUTO<br/><em>JENJANG</em></h1>
+      <p class="hero-sub">Nyaman Seharian — dari Rapat sampai Kondangan</p>
+      <div class="hero-badges">
+        <span class="badge">✓ Bahan Premium</span>
+        <span class="badge">✓ Sol Anti-Selip</span>
+        <span class="badge">✓ Gratis Ongkir</span>
+      </div>
+      <a href="#order" class="btn-primary" onclick="fbq('track','InitiateCheckout')">
+        Pesan Sekarang – Stok Terbatas
+      </a>
+      <p class="hero-note">⚡ Sisa <span id="stockCount">12</span> pasang hari ini</p>
+    </div>
+    <div class="hero-scroll">
+      <span>scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== TRUST BAR ===== -->
+  <div class="trust-bar">
+    <div class="trust-inner">
+      <div class="trust-item">
+        <span class="trust-icon">⭐</span>
+        <div><strong>4.9/5</strong><span>Rating Shopee</span></div>
+      </div>
+      <div class="trust-divider"></div>
+      <div class="trust-item">
+        <span class="trust-icon">📦</span>
+        <div><strong>500+</strong><span>Terjual Bulan Ini</span></div>
+      </div>
+      <div class="trust-divider"></div>
+      <div class="trust-item">
+        <span class="trust-icon">🚚</span>
+        <div><strong>Gratis Ongkir</strong><span>Seluruh Indonesia</span></div>
+      </div>
+      <div class="trust-divider"></div>
+      <div class="trust-item">
+        <span class="trust-icon">🔄</span>
+        <div><strong>Garansi</strong><span>Tukar Ukuran</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== PRODUCT SECTION ===== -->
+  <section class="product-section" id="product">
+    <div class="container">
+      <p class="section-eyebrow">Koleksi Unggulan</p>
+      <h2 class="section-title">LOVEE JENI Heels</h2>
+      <p class="section-desc">Satu heels, semua momen. Desain minimalis yang timeless dengan kenyamanan sepanjang hari.</p>
+
+      <!-- Color Selector -->
+      <div class="color-selector" id="colorSelector">
+        <p class="selector-label">Pilih Warna:</p>
+        <div class="color-options">
+          <button class="color-btn active" data-color="cream" data-label="Light Cream" onclick="selectColor(this)">
+            <span class="color-swatch" style="background:#F5EDE0; border:2px solid #C9A84C;"></span>
+            <span>Light Cream</span>
+          </button>
+          <button class="color-btn" data-color="biscuit" data-label="Biscuit" onclick="selectColor(this)">
+            <span class="color-swatch" style="background:#D4A574;"></span>
+            <span>Biscuit</span>
+          </button>
+          <button class="color-btn" data-color="black" data-label="Hitam" onclick="selectColor(this)">
+            <span class="color-swatch" style="background:#1A1A1A;"></span>
+            <span>Hitam</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Product Image Display -->
+      <div class="product-showcase">
+        <div class="product-main-img">
+          <img src="assets/product-cream.png" alt="LOVEE JENI Heels Light Cream" id="productImg" />
+          <div class="product-tag" id="productTag">Light Cream</div>
+        </div>
+        <div class="product-thumbnails">
+          <img src="assets/product-cream.png" alt="Light Cream" class="thumb active" onclick="selectThumb(this, 'cream')" />
+          <img src="assets/product-biscuit.png" alt="Biscuit" class="thumb" onclick="selectThumb(this, 'biscuit')" />
+          <img src="assets/product-black.png" alt="Hitam" class="thumb" onclick="selectThumb(this, 'black')" />
+          <img src="assets/heel-detail.png" alt="Detail Heel" class="thumb" onclick="selectThumb(this, 'detail')" />
+        </div>
+      </div>
+
+      <!-- Features Grid -->
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">👠</div>
+          <h3>Kitten Heel 5 CM</h3>
+          <p>Tinggi ideal — kaki terlihat jenjang tanpa pegal. Perfect untuk dipakai dari pagi sampai malam.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🌿</div>
+          <h3>Bahan Premium Vegan Leather</h3>
+          <p>Tekstur lembut, tidak mudah lecet, mudah dibersihkan. Tahan lama untuk pemakaian harian.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🛡️</div>
+          <h3>Sol Anti-Selip</h3>
+          <p>Rubber outsole tebal dengan grip kuat. Aman di lantai licin kantor maupun outdoor.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">✨</div>
+          <h3>Square Toe Modern</h3>
+          <p>Ujung kotak memberikan ruang lebih untuk jari kaki. Stylish & nyaman sepanjang hari.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🔒</div>
+          <h3>Ankle Strap Adjustable</h3>
+          <p>Gesper gold-plated yang bisa disesuaikan. Sandal tidak mudah lepas saat berjalan.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">💝</div>
+          <h3>Insole Empuk</h3>
+          <p>Padding tebal di dalam sol memastikan kaki tetap nyaman bahkan setelah berjam-jam dipakai.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LIFESTYLE / OCCASION ===== -->
+  <section class="occasion-section">
+    <div class="container">
+      <p class="section-eyebrow">Cocok untuk</p>
+      <h2 class="section-title">Untuk Setiap Momen Mu</h2>
+      <div class="occasion-grid">
+        <div class="occasion-card">
+          <span class="occasion-emoji">💼</span>
+          <h3>Kerja & Meeting</h3>
+          <p>Tampil profesional & percaya diri di kantor atau presentasi klien</p>
+        </div>
+        <div class="occasion-card">
+          <span class="occasion-emoji">💍</span>
+          <h3>Kondangan & Pesta</h3>
+          <p>Elegan untuk resepsi pernikahan, wisuda, dan acara formal lainnya</p>
+        </div>
+        <div class="occasion-card">
+          <span class="occasion-emoji">☕</span>
+          <h3>Hangout & Dinner</h3>
+          <p>Stylish untuk brunch, date night, atau jalan-jalan di mall</p>
+        </div>
+        <div class="occasion-card">
+          <span class="occasion-emoji">📸</span>
+          <h3>Foto & Content</h3>
+          <p>OOTD-able, photogenic dari segala angle untuk konten media sosial</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIAL ===== -->
+  <section class="testimonial-section">
+    <div class="container">
+      <p class="section-eyebrow">Kata Mereka</p>
+      <h2 class="section-title">Real Reviews dari Customer LOVEE</h2>
+      <div class="testimonial-grid">
+        <div class="testimonial-card">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p>"Udah coba banyak heels tapi ini yang paling nyaman! Dipake kondangan 6 jam gak pegel sama sekali. Beli 2 warna sekalian!"</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">A</div>
+            <div><strong>Aulia R.</strong><span>Jakarta · Verified Buyer</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p>"Kualitas bahan premium banget untuk harganya. Ankle strap-nya kokoh, gespernya gold cantik. Udah repeat order 3x!"</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">S</div>
+            <div><strong>Sinta M.</strong><span>Bandung · Verified Buyer</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p>"Akhirnya nemu heels yang bisa dipake kerja seharian! Warna biscuit-nya hits banget, cocok mix-match semua outfit."</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">D</div>
+            <div><strong>Dewi K.</strong><span>Surabaya · Verified Buyer</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ORDER FORM ===== -->
+  <section class="order-section" id="order">
+    <div class="container">
+      <p class="section-eyebrow">Pesan Sekarang</p>
+      <h2 class="section-title">Dapatkan LOVEE JENI Heels-mu</h2>
+
+      <div class="order-wrapper">
+        <!-- Price Box -->
+        <div class="price-box">
+          <div class="price-badge">SPECIAL PRICE</div>
+          <div class="price-original">Rp 299.000</div>
+          <div class="price-current">Rp 219.000</div>
+          <div class="price-save">Hemat Rp 80.000 (27% OFF)</div>
+          <ul class="price-includes">
+            <li>✓ Gratis Ongkir ke seluruh Indonesia</li>
+            <li>✓ Garansi Tukar Ukuran</li>
+            <li>✓ Dikemas Premium Gift Box</li>
+            <li>✓ Dikirim dalam 1×24 jam</li>
+          </ul>
+          <div class="countdown-box">
+            <p>Harga spesial berakhir dalam:</p>
+            <div class="countdown" id="countdown">
+              <span id="hours">23</span>:<span id="minutes">59</span>:<span id="seconds">47</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Order Form -->
+        <div class="order-form-box">
+          <h3>Form Pemesanan</h3>
+          <div class="form-group">
+            <label for="nama">Nama Lengkap *</label>
+            <input type="text" id="nama" placeholder="Nama penerima" required />
+          </div>
+          <div class="form-group">
+            <label for="wa">No. WhatsApp *</label>
+            <input type="tel" id="wa" placeholder="08xxxxxxxxxx" required />
+          </div>
+          <div class="form-group">
+            <label for="alamat">Alamat Lengkap *</label>
+            <textarea id="alamat" rows="3" placeholder="Jl., No. Rumah, RT/RW, Kelurahan, Kecamatan, Kota/Kab, Provinsi" required></textarea>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="warna">Warna *</label>
+              <select id="warna" required>
+                <option value="">-- Pilih Warna --</option>
+                <option value="Light Cream">Light Cream</option>
+                <option value="Biscuit">Biscuit</option>
+                <option value="Hitam">Hitam</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="ukuran">Ukuran *</label>
+              <select id="ukuran" required>
+                <option value="">-- Pilih Ukuran --</option>
+                <option value="36">36</option>
+                <option value="37">37</option>
+                <option value="38">38</option>
+                <option value="39">39</option>
+                <option value="40">40</option>
+                <option value="41">41</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="qty">Jumlah *</label>
+            <div class="qty-control">
+              <button type="button" class="qty-btn" onclick="changeQty(-1)">−</button>
+              <input type="number" id="qty" value="1" min="1" max="10" readonly />
+              <button type="button" class="qty-btn" onclick="changeQty(1)">+</button>
+            </div>
+          </div>
+
+          <!-- Shipping -->
+          <div class="form-group">
+            <label>Ekspedisi Pengiriman *</label>
+            <div class="shipping-options">
+              <label class="shipping-opt">
+                <input type="radio" name="ekspedisi" value="JNE REG" checked /> JNE REG (2–3 hari)
+              </label>
+              <label class="shipping-opt">
+                <input type="radio" name="ekspedisi" value="JNE YES" /> JNE YES (1 hari)
+              </label>
+              <label class="shipping-opt">
+                <input type="radio" name="ekspedisi" value="J&T Express" /> J&T Express (2–3 hari)
+              </label>
+              <label class="shipping-opt">
+                <input type="radio" name="ekspedisi" value="SiCepat REG" /> SiCepat REG (2–3 hari)
+              </label>
+              <label class="shipping-opt">
+                <input type="radio" name="ekspedisi" value="AnterAja" /> AnterAja (2–3 hari)
+              </label>
+            </div>
+          </div>
+
+          <!-- Payment Method -->
+          <div class="form-group">
+            <label>Metode Pembayaran *</label>
+            <div class="payment-options">
+              <label class="payment-opt" onclick="showPayment('transfer')">
+                <input type="radio" name="payment" value="transfer" checked />
+                <span class="pay-icon">🏦</span>
+                <span>Transfer Bank</span>
+              </label>
+              <label class="payment-opt" onclick="showPayment('qris')">
+                <input type="radio" name="payment" value="qris" />
+                <span class="pay-icon">📱</span>
+                <span>QRIS</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Transfer Bank Info -->
+          <div class="payment-detail" id="paymentTransfer">
+            <div class="bank-list">
+              <div class="bank-item">
+                <div class="bank-logo">BCA</div>
+                <div class="bank-info">
+                  <span class="bank-no">1234567890</span>
+                  <span class="bank-name">a.n. LOVEE Official Store</span>
+                </div>
+                <button class="copy-btn" onclick="copyText('1234567890')">Salin</button>
+              </div>
+              <div class="bank-item">
+                <div class="bank-logo">Mandiri</div>
+                <div class="bank-info">
+                  <span class="bank-no">0987654321</span>
+                  <span class="bank-name">a.n. LOVEE Official Store</span>
+                </div>
+                <button class="copy-btn" onclick="copyText('0987654321')">Salin</button>
+              </div>
+              <div class="bank-item">
+                <div class="bank-logo">BRI</div>
+                <div class="bank-info">
+                  <span class="bank-no">1122334455</span>
+                  <span class="bank-name">a.n. LOVEE Official Store</span>
+                </div>
+                <button class="copy-btn" onclick="copyText('1122334455')">Salin</button>
+              </div>
+            </div>
+            <p class="transfer-note">⚠️ Setelah transfer, simpan bukti pembayaran. Konfirmasi via WhatsApp ke nomor di bawah.</p>
+          </div>
+
+          <!-- QRIS Info -->
+          <div class="payment-detail hidden" id="paymentQris">
+            <div class="qris-box">
+              <div class="qris-placeholder">
+                <div class="qris-mock">
+                  <p>QRIS</p>
+                  <div class="qr-pattern"></div>
+                  <p class="qris-name">LOVEE Official Store</p>
+                  <p class="qris-note">Scan dengan GoPay, OVO, Dana, ShopeePay, LinkAja, atau m-banking</p>
+                </div>
+              </div>
+              <p class="qris-download">Download kode QRIS via WhatsApp setelah mengisi form</p>
+            </div>
+          </div>
+
+          <!-- Total -->
+          <div class="order-total" id="orderTotal">
+            <div class="total-row">
+              <span>Harga Produk</span>
+              <span id="totalHarga">Rp 219.000</span>
+            </div>
+            <div class="total-row">
+              <span>Ongkos Kirim</span>
+              <span class="free-ongkir">GRATIS</span>
+            </div>
+            <div class="total-row total-final">
+              <strong>Total Bayar</strong>
+              <strong id="totalFinal">Rp 219.000</strong>
+            </div>
+          </div>
+
+          <button class="btn-order" onclick="submitOrder()">
+            🛍️ Pesan via WhatsApp
+          </button>
+          <p class="form-note">Kamu akan diarahkan ke WhatsApp untuk konfirmasi pesanan & pembayaran</p>
+
+          <!-- Catatan ukuran -->
+          <div class="size-guide">
+            <details>
+              <summary>📏 Panduan Ukuran</summary>
+              <table class="size-table">
+                <thead>
+                  <tr><th>Size</th><th>Panjang Kaki</th><th>Untuk Kaki</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>36</td><td>23 cm</td><td>Normal – Sempit</td></tr>
+                  <tr><td>37</td><td>23.5 cm</td><td>Normal</td></tr>
+                  <tr><td>38</td><td>24 cm</td><td>Normal – Lebar</td></tr>
+                  <tr><td>39</td><td>24.5 cm</td><td>Normal</td></tr>
+                  <tr><td>40</td><td>25 cm</td><td>Normal – Lebar</td></tr>
+                  <tr><td>41</td><td>25.5 cm</td><td>Normal – Lebar</td></tr>
+                </tbody>
+              </table>
+              <p class="size-tip">💡 Jika kaki lebar atau ukuran setengah, kami sarankan ambil 1 size UP.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="faq-section">
+    <div class="container">
+      <p class="section-eyebrow">FAQ</p>
+      <h2 class="section-title">Pertanyaan Umum</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            Berapa lama pengiriman? <span class="faq-arrow">▼</span>
+          </button>
+          <div class="faq-a">Pesanan dikemas dan dikirim dalam 1×24 jam setelah pembayaran dikonfirmasi. Estimasi tiba 2–3 hari kerja untuk JNE REG/J&T, 1 hari untuk JNE YES.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            Apakah bisa tukar ukuran? <span class="faq-arrow">▼</span>
+          </button>
+          <div class="faq-a">Ya! Kami memberikan garansi tukar ukuran selama 7 hari setelah barang diterima, dengan syarat barang belum dipakai dan label masih terpasang. Ongkir tukar ditanggung pembeli.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            Apakah ada COD? <span class="faq-arrow">▼</span>
+          </button>
+          <div class="faq-a">Saat ini kami hanya menerima pembayaran via Transfer Bank dan QRIS. Untuk COD, silakan order melalui toko Shopee kami: Vee Ofc Store.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            Bagaimana cara konfirmasi pembayaran? <span class="faq-arrow">▼</span>
+          </button>
+          <div class="faq-a">Setelah menekan tombol "Pesan via WhatsApp", kamu akan diarahkan ke WhatsApp kami. Kirimkan bukti transfer/screenshot QRIS beserta nama dan alamat. Pesanan akan diproses segera.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            Apakah tersedia di Shopee & Tokopedia? <span class="faq-arrow">▼</span>
+          </button>
+          <div class="faq-a">Ya! Produk LOVEE juga tersedia di Shopee (Vee Ofc Store). Untuk pembelian di landing page ini, kamu mendapatkan harga spesial yang tidak tersedia di marketplace.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="logo">
+            <span class="logo-v">V</span><span class="logo-text">LOVEE</span>
+          </div>
+          <p>Women's footwear brand yang mengutamakan kenyamanan, kualitas, dan gaya untuk wanita modern Indonesia.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Toko Kami</h4>
+          <a href="https://shopee.co.id/vee_ofc" target="_blank">🛍️ Shopee – Vee Ofc Store</a>
+          <a href="https://wa.me/628xxxxxxxxxx" target="_blank">💬 WhatsApp CS</a>
+          <a href="https://instagram.com/lovee.id" target="_blank">📸 Instagram @lovee.id</a>
+        </div>
+        <div class="footer-contact">
+          <h4>Hubungi Kami</h4>
+          <p>WhatsApp: <a href="https://wa.me/628xxxxxxxxxx">+62 8xx-xxxx-xxxx</a></p>
+          <p>Jam Operasional: 08.00 – 21.00 WIB</p>
+          <p>Senin – Minggu</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 LOVEE Official Store · All Rights Reserved</p>
+        <p>Produk asli, bukan KW. Waspada toko tidak resmi.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float Button -->
+  <a href="https://wa.me/628xxxxxxxxxx?text=Halo%20LOVEE!%20Saya%20mau%20pesan%20JENI%20Heels" 
+     class="wa-float" target="_blank" aria-label="Chat WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
